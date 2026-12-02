@@ -733,7 +733,7 @@
       "pvp": null,
       "perf_1m": 7.18,
       "perf_3m": 8.23,
-      "perf_6m": 8.83,
+      "perf_6m": 8.82,
       "perf_12m": null,
       "spark": [
         37.09,
@@ -958,6 +958,54 @@
         17.47,
         17.13,
         17.15
+      ]
+    },
+    "SANB11": {
+      "stock": "SANB11",
+      "name": "Santander BR",
+      "close": 27.7,
+      "change": 0.73,
+      "volume": 2192100,
+      "market_cap": 0,
+      "sector": "Financial Services",
+      "type": "stock",
+      "dy": null,
+      "pvp": null,
+      "perf_1m": 12.42,
+      "perf_3m": -6.37,
+      "perf_6m": 5.34,
+      "perf_12m": null,
+      "spark": [
+        31.55,
+        29.76,
+        31.73,
+        31.54,
+        32.84,
+        34.98,
+        33.5,
+        32.71,
+        30.4,
+        28.65,
+        29.67,
+        30.1,
+        27.68,
+        26.72,
+        26.19,
+        25.83,
+        26.17,
+        25.92,
+        25.37,
+        26.57,
+        28.52,
+        29.41,
+        29.27,
+        29.96,
+        29.05,
+        28.34,
+        28.47,
+        26.3,
+        25.66,
+        27.7
       ]
     },
     "BPAC11": {
@@ -5303,7 +5351,7 @@
         55.06,
         55.03,
         55.84,
-        55.04,
+        55.03,
         55.98,
         56.26,
         59.47,
@@ -10619,18 +10667,18 @@
     "BTC": {
       "stock": "BTC",
       "name": "BTC",
-      "close": 59589.91,
-      "change": -0.05,
-      "volume": 26332545024,
+      "close": 59766.23,
+      "change": 0.24,
+      "volume": 25934723072,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -19.43,
-      "perf_3m": -28.68,
-      "perf_6m": -6.76,
-      "perf_12m": -16.44,
+      "perf_1m": -19.2,
+      "perf_3m": -28.47,
+      "perf_6m": -6.48,
+      "perf_12m": -16.19,
       "spark": [
         91350.2,
         88175.18,
@@ -10661,24 +10709,24 @@
         82141.46,
         80805.08,
         74584.65,
-        59589.91
+        59766.23
       ]
     },
     "ETH": {
       "stock": "ETH",
       "name": "ETH",
-      "close": 1665.33,
-      "change": 0.22,
-      "volume": 9116110848,
+      "close": 1671.99,
+      "change": 0.62,
+      "volume": 8912844800,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -19.0,
-      "perf_3m": -37.95,
-      "perf_6m": -12.74,
-      "perf_12m": -23.19,
+      "perf_1m": -18.67,
+      "perf_3m": -37.7,
+      "perf_6m": -12.39,
+      "perf_12m": -22.88,
       "spark": [
         2997.94,
         3060.59,
@@ -10709,24 +10757,24 @@
         2440.48,
         2347.73,
         2120.98,
-        1665.33
+        1671.99
       ]
     },
     "SOL": {
       "stock": "SOL",
       "name": "SOL",
-      "close": 72.31,
-      "change": -0.14,
-      "volume": 1989418368,
+      "close": 72.17,
+      "change": -0.33,
+      "volume": 1990058368,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -13.22,
-      "perf_3m": -38.72,
-      "perf_6m": -1.75,
-      "perf_12m": -21.15,
+      "perf_1m": -13.38,
+      "perf_3m": -38.84,
+      "perf_6m": -1.94,
+      "perf_12m": -21.3,
       "spark": [
         138.67,
         129.48,
@@ -10757,24 +10805,24 @@
         105.33,
         101.25,
         86.24,
-        72.31
+        72.17
       ]
     },
     "ADA": {
       "stock": "ADA",
       "name": "ADA",
       "close": 0.15,
-      "change": -0.41,
-      "volume": 180933376,
+      "change": -0.39,
+      "volume": 178053232,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -15.3,
-      "perf_3m": -40.1,
-      "perf_6m": -8.82,
-      "perf_12m": -45.35,
+      "perf_1m": -15.28,
+      "perf_3m": -40.08,
+      "perf_6m": -8.8,
+      "perf_12m": -45.34,
       "spark": [
         0.43,
         0.4,
@@ -10812,17 +10860,17 @@
       "stock": "XRP",
       "name": "XRP",
       "close": 0.94,
-      "change": -0.82,
-      "volume": 1708028416,
+      "change": -0.8,
+      "volume": 1704854784,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -10.84,
-      "perf_3m": -36.93,
-      "perf_6m": -12.5,
-      "perf_12m": -33.63,
+      "perf_1m": -10.82,
+      "perf_3m": -36.92,
+      "perf_6m": -12.49,
+      "perf_12m": -33.61,
       "spark": [
         2.16,
         1.98,
@@ -10859,9 +10907,9 @@
     "BNB": {
       "stock": "BNB",
       "name": "BNB",
-      "close": 563.38,
+      "close": 563.41,
       "change": -0.3,
-      "volume": 1084797056,
+      "volume": 1066579712,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
@@ -10870,7 +10918,7 @@
       "perf_1m": -17.09,
       "perf_3m": -26.66,
       "perf_6m": -1.4,
-      "perf_12m": -12.97,
+      "perf_12m": -12.96,
       "spark": [
         877.03,
         877.81,
@@ -10901,24 +10949,24 @@
         728.67,
         744.15,
         683.29,
-        563.38
+        563.41
       ]
     },
     "DOGE": {
       "stock": "DOGE",
       "name": "DOGE",
       "close": 0.06,
-      "change": 0.33,
-      "volume": 392637856,
+      "change": 0.31,
+      "volume": 387408416,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -12.76,
-      "perf_3m": -37.65,
-      "perf_6m": -15.95,
-      "perf_12m": -38.72,
+      "perf_1m": -12.77,
+      "perf_3m": -37.66,
+      "perf_6m": -15.96,
+      "perf_12m": -38.73,
       "spark": [
         0.15,
         0.13,
@@ -10977,14 +11025,14 @@
   },
   "dolar": {
     "stock": "USD/BRL",
-    "close": 5.5724,
-    "change": 0.09
+    "close": 5.5788,
+    "change": 0.2
   },
-  "atualizado_em": "02/12/2026 10:11",
+  "atualizado_em": "02/12/2026 11:34",
   "euro": {
     "stock": "EUR/BRL",
-    "close": 6.0704,
-    "change": 0.28
+    "close": 6.0697,
+    "change": 0.27
   },
   "di_futuro": [
     {
@@ -11047,38 +11095,38 @@
   "commodities": {
     "OURO": {
       "stock": "Ouro",
-      "close": 3650.7,
-      "change": 0.63,
+      "close": 3657.9,
+      "change": 0.83,
       "unidade": "US$/onça"
     },
     "PRATA": {
       "stock": "Prata",
-      "close": 43.88,
-      "change": 2.53,
+      "close": 44.02,
+      "change": 2.86,
       "unidade": "US$/onça"
     },
     "BRENT": {
       "stock": "Petróleo Brent",
-      "close": 96.31,
-      "change": 1.6,
+      "close": 95.91,
+      "change": 1.18,
       "unidade": "US$/barril"
     },
     "WTI": {
       "stock": "Petróleo WTI",
-      "close": 87.69,
-      "change": 1.48,
+      "close": 87.37,
+      "change": 1.11,
       "unidade": "US$/barril"
     },
     "GAS": {
       "stock": "Gás Natural",
-      "close": 3.55,
-      "change": 1.87,
+      "close": 3.52,
+      "change": 1.0,
       "unidade": "US$/MMBtu"
     },
     "COBRE": {
       "stock": "Cobre",
-      "close": 5.64,
-      "change": 2.47,
+      "close": 5.65,
+      "change": 2.65,
       "unidade": "US$/libra"
     },
     "MINERIO": {
@@ -11089,28 +11137,28 @@
     },
     "SOJA": {
       "stock": "Soja",
-      "close": 1280.5,
-      "change": 0.75,
+      "close": 1276.0,
+      "change": 0.39,
       "unidade": "¢/bushel"
     },
     "MILHO": {
       "stock": "Milho",
-      "close": 465.0,
-      "change": 4.26,
+      "close": 464.5,
+      "change": 4.15,
       "unidade": "¢/bushel"
     },
     "CAFE": {
       "stock": "Café",
-      "close": 267.25,
-      "change": -2.0,
+      "close": 265.85,
+      "change": -0.52,
       "unidade": "¢/libra"
     },
     "ACUCAR": {
       "stock": "Açúcar",
-      "close": 17.82,
-      "change": -2.62,
+      "close": 18.46,
+      "change": 0.87,
       "unidade": "¢/libra"
     }
   },
-  "atualizado_iso": "2026-12-02T10:11:31Z"
+  "atualizado_iso": "2026-12-02T11:34:17Z"
 }
