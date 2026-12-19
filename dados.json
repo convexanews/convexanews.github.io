@@ -1632,54 +1632,6 @@
         26.86
       ]
     },
-    "CMIG4": {
-      "stock": "CMIG4",
-      "name": "Cemig PN",
-      "close": 11.22,
-      "change": -0.09,
-      "volume": 14184900,
-      "market_cap": 37430074496,
-      "sector": "Utilities",
-      "type": "stock",
-      "dy": null,
-      "pvp": null,
-      "perf_1m": 2.65,
-      "perf_3m": 0.08,
-      "perf_6m": 7.87,
-      "perf_12m": null,
-      "spark": [
-        9.94,
-        10.49,
-        10.12,
-        10.91,
-        10.71,
-        11.14,
-        10.84,
-        11.18,
-        11.76,
-        13.2,
-        12.75,
-        11.66,
-        11.01,
-        10.48,
-        10.53,
-        10.65,
-        10.81,
-        11.02,
-        11.12,
-        10.61,
-        9.89,
-        10.72,
-        11.15,
-        10.89,
-        11.87,
-        11.83,
-        10.07,
-        11.03,
-        11.29,
-        11.22
-      ]
-    },
     "AURE3": {
       "stock": "AURE3",
       "name": "Auren Energia",
@@ -6693,7 +6645,7 @@
         138.21,
         144.71,
         147.35,
-        151.16,
+        151.15,
         153.65,
         153.91,
         154.7,
@@ -10667,18 +10619,18 @@
     "BTC": {
       "stock": "BTC",
       "name": "BTC",
-      "close": 47319.0,
-      "change": 3.54,
-      "volume": 24192190464,
+      "close": 46811.01,
+      "change": 2.42,
+      "volume": 20877387776,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -20.23,
-      "perf_3m": -41.86,
-      "perf_6m": -24.92,
-      "perf_12m": -35.23,
+      "perf_1m": -21.09,
+      "perf_3m": -42.48,
+      "perf_6m": -25.73,
+      "perf_12m": -35.92,
       "spark": [
         88103.38,
         87508.83,
@@ -10709,24 +10661,24 @@
         78248.45,
         68249.27,
         60378.2,
-        47319.0
+        46811.01
       ]
     },
     "ETH": {
       "stock": "ETH",
       "name": "ETH",
-      "close": 1560.74,
-      "change": 3.03,
-      "volume": 11744203776,
+      "close": 1543.16,
+      "change": 1.87,
+      "volume": 10140388352,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -5.18,
-      "perf_3m": -34.96,
-      "perf_6m": -17.02,
-      "perf_12m": -31.71,
+      "perf_1m": -6.25,
+      "perf_3m": -35.7,
+      "perf_6m": -17.96,
+      "perf_12m": -32.48,
       "spark": [
         2977.97,
         2967.04,
@@ -10757,24 +10709,24 @@
         2273.05,
         1927.59,
         1690.77,
-        1560.74
+        1543.16
       ]
     },
     "SOL": {
       "stock": "SOL",
       "name": "SOL",
-      "close": 60.34,
-      "change": 4.59,
-      "volume": 3351367680,
+      "close": 59.69,
+      "change": 3.46,
+      "volume": 2890956544,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -14.36,
-      "perf_3m": -41.59,
-      "perf_6m": -19.84,
-      "perf_12m": -28.97,
+      "perf_1m": -15.28,
+      "perf_3m": -42.22,
+      "perf_6m": -20.7,
+      "perf_12m": -29.73,
       "spark": [
         126.19,
         124.48,
@@ -10805,24 +10757,24 @@
         94.45,
         78.1,
         70.39,
-        60.34
+        59.69
       ]
     },
     "ADA": {
       "stock": "ADA",
       "name": "ADA",
       "close": 0.13,
-      "change": 1.9,
-      "volume": 241315472,
+      "change": 1.49,
+      "volume": 228085808,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -8.31,
-      "perf_3m": -39.17,
-      "perf_6m": -24.22,
-      "perf_12m": -46.54,
+      "perf_1m": -8.67,
+      "perf_3m": -39.41,
+      "perf_6m": -24.52,
+      "perf_12m": -46.75,
       "spark": [
         0.38,
         0.33,
@@ -10859,18 +10811,18 @@
     "XRP": {
       "stock": "XRP",
       "name": "XRP",
-      "close": 0.8,
-      "change": 3.55,
-      "volume": 1753537152,
+      "close": 0.79,
+      "change": 2.49,
+      "volume": 1576788992,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -15.09,
-      "perf_3m": -38.32,
-      "perf_6m": -20.38,
-      "perf_12m": -41.18,
+      "perf_1m": -15.95,
+      "perf_3m": -38.94,
+      "perf_6m": -21.19,
+      "perf_12m": -41.78,
       "spark": [
         1.91,
         1.84,
@@ -10901,24 +10853,24 @@
         1.25,
         1.01,
         0.94,
-        0.8
+        0.79
       ]
     },
     "BNB": {
       "stock": "BNB",
       "name": "BNB",
-      "close": 456.33,
-      "change": 3.04,
-      "volume": 773555264,
+      "close": 451.32,
+      "change": 1.91,
+      "volume": 715007680,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -17.28,
-      "perf_3m": -36.36,
-      "perf_6m": -24.83,
-      "perf_12m": -24.87,
+      "perf_1m": -18.19,
+      "perf_3m": -37.06,
+      "perf_6m": -25.66,
+      "perf_12m": -25.7,
       "spark": [
         855.94,
         863.26,
@@ -10949,24 +10901,24 @@
         711.88,
         629.43,
         553.57,
-        456.33
+        451.32
       ]
     },
     "DOGE": {
       "stock": "DOGE",
       "name": "DOGE",
       "close": 0.05,
-      "change": 3.9,
-      "volume": 474524032,
+      "change": 3.48,
+      "volume": 458754432,
       "market_cap": 0,
       "sector": "",
       "type": "crypto",
       "dy": null,
       "pvp": null,
-      "perf_1m": -12.15,
-      "perf_3m": -37.13,
-      "perf_6m": -28.38,
-      "perf_12m": -46.51,
+      "perf_1m": -12.5,
+      "perf_3m": -37.39,
+      "perf_6m": -28.67,
+      "perf_12m": -46.72,
       "spark": [
         0.13,
         0.12,
@@ -11028,70 +10980,13 @@
     "close": 5.6782,
     "change": 0.25
   },
-  "atualizado_em": "19/12/2026 14:51",
+  "atualizado_em": "19/12/2026 18:59",
   "euro": {
     "stock": "EUR/BRL",
     "close": 6.0716,
     "change": -1.15
   },
-  "di_futuro": [
-    {
-      "symb": "DI1F27",
-      "venc": "2027-01-04",
-      "taxa": 13.653,
-      "ant": 13.654,
-      "contratos": 8801153
-    },
-    {
-      "symb": "DI1G27",
-      "venc": "2027-02-01",
-      "taxa": 13.66,
-      "ant": 13.661,
-      "contratos": 1136393
-    },
-    {
-      "symb": "DI1J27",
-      "venc": "2027-04-01",
-      "taxa": 13.67,
-      "ant": 13.678,
-      "contratos": 3337915
-    },
-    {
-      "symb": "DI1F28",
-      "venc": "2028-01-03",
-      "taxa": 13.58,
-      "ant": 13.534,
-      "contratos": 5227129
-    },
-    {
-      "symb": "DI1F29",
-      "venc": "2029-01-02",
-      "taxa": 13.5,
-      "ant": 13.442,
-      "contratos": 3777991
-    },
-    {
-      "symb": "DI1F30",
-      "venc": "2030-01-02",
-      "taxa": 13.625,
-      "ant": 13.571,
-      "contratos": 1933355
-    },
-    {
-      "symb": "DI1F31",
-      "venc": "2031-01-02",
-      "taxa": 13.72,
-      "ant": 13.661,
-      "contratos": 2908862
-    },
-    {
-      "symb": "DI1F32",
-      "venc": "2032-01-02",
-      "taxa": 13.815,
-      "ant": 13.759,
-      "contratos": 1388597
-    }
-  ],
+  "di_futuro": [],
   "commodities": {
     "OURO": {
       "stock": "Ouro",
@@ -11160,5 +11055,5 @@
       "unidade": "¢/libra"
     }
   },
-  "atualizado_iso": "2026-12-19T14:51:36Z"
+  "atualizado_iso": "2026-12-19T18:59:27Z"
 }
